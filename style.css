@@ -1,0 +1,160 @@
+/* --- CONFIGURAÇÕES GERAIS --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    text-align: center;
+    padding-bottom: 100px; /* Espaço para não cobrir o conteúdo com os botões fixos */
+}
+
+header {
+    background-color: #e67e22;
+    color: white;
+    padding: 2rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.container {
+    padding: 20px;
+}
+
+/* --- CARDÁPIO --- */
+#menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.apeta {
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+.Pedir
+{
+    background-color: #e67e22;
+    color: rgb(44, 44, 44);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+
+}
+.card:hover { transform: translateY(-5px); }
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* --- SEÇÃO SACOLA E DADOS --- */
+#sacola {
+    margin: 50px auto;
+    background: #fff;
+    padding: 20px;
+    border-top: 5px solid #e67e22;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#dados-cliente {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+#dados-cliente h3 {
+    color: #e67e22;
+    margin-bottom: 5px;
+}
+
+#dados-cliente input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+#dados-cliente input:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.2);
+}
+
+/* --- LISTA DO CARRINHO --- */
+#lista-carrinho {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+#lista-carrinho li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+.total {
+    font-size: 1.3rem;
+    margin: 20px 0;
+    color: #c0392b;
+}
+
+/* --- BOTÕES FLUTUANTES (WhatsApp e iFood) --- */
+.container-flutuante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+.btn-flutuante {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.btn-flutuante:hover { transform: scale(1.08); }
+
+.btn-flutuante img {
+    width: 24px;
+    margin-right: 10px;
+}
+
+.whatsapp { background-color: #25d366; }
+.ifood { background-color: #ea1d2c; }
+
+/* Ajuste para telas pequenas */
+@media (max-width: 480px) {
+    .btn-flutuante span { display: none; }
+    .btn-flutuante { padding: 15px; border-radius: 50%; }
+    .btn-flutuante img { margin-right: 0; width: 30px; }
+}
